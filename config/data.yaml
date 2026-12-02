@@ -1,0 +1,8 @@
+# Update the path and class names for your YOLO-labeled dataset.
+path: ../dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: person

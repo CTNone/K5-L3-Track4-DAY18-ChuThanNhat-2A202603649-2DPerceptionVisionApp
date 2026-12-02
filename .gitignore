@@ -6,3 +6,9 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+/models/*.pt
+!/models/best.pt
+/models/*.mp4
+/models/seq_*.jpg
+/models/results.png
+/dataset/

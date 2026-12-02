@@ -1,0 +1,19 @@
+Ultralytics 8.4.225 🚀 Python-3.13.16 torch-2.11.0+cu130 CUDA:0 (Tesla T4, 14912MiB)
+YOLO11n summary (fused): 101 layers, 2,597,051 parameters, 0 gradients, 6.4 GFLOPs
+val: Fast image access ✅ (ping: 0.0±0.0 ms, read: 1440.4±413.7 MB/s, size: 42.7 KB)
+val: Scanning /kaggle/working/People-Tracking-and-Counting-1/valid/labels.cache... 300 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 300/300 69.9Mit/s 0.0s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 19/19 5.8it/s 3.3s0.1s
+                   all        300       6205      0.951      0.943      0.981      0.884
+Speed: 0.9ms preprocess, 3.7ms inference, 0.0ms loss, 1.2ms postprocess per image
+Results saved to /kaggle/working/runs/detect/val
+
+Ultralytics 8.4.225 🚀 Python-3.13.16 torch-2.11.0+cu130 CUDA:0 (Tesla T4, 14912MiB)
+YOLO11n summary (fused): 101 layers, 2,597,051 parameters, 0 gradients, 6.4 GFLOPs
+val: Fast image access ✅ (ping: 0.0±0.0 ms, read: 1449.3±377.9 MB/s, size: 42.4 KB)
+val: Scanning /kaggle/working/People-Tracking-and-Counting-1/test/labels... 300 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 300/300 1.1Kit/s 0.3s<0.1s
+val: New cache created: /kaggle/working/People-Tracking-and-Counting-1/test/labels.cache
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 19/19 6.1it/s 3.1s0.1s
+                   all        300       6152      0.948      0.942       0.98      0.885
+Speed: 0.7ms preprocess, 3.5ms inference, 0.0ms loss, 1.2ms postprocess per image
+Results saved to /kaggle/working/runs/detect/val-2
+

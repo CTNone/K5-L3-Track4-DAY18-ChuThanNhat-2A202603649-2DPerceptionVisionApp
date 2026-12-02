@@ -90,6 +90,9 @@ def demo_files(files: list[Path], app: str) -> list[Path]:
 
 
 def main() -> int:
+    # Keep Vietnamese INFO/FAIL messages printable in legacy Windows consoles.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     fails, infos = [], []
     rp = ROOT / "REPORT.md"
     if not rp.exists():
